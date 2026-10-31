@@ -197,6 +197,19 @@
 		},
 		{
 			"enable": true,
+			"name": "重定向 PikPak 视频链接",
+			"ruleType": "redirect",
+			"group": "重定向请求",
+			"isFunction": false,
+			"to": "https://dl-$1.pikpak.site/$2",
+			"condition": {
+				"regex": "^https?:\\/\\/dl-(.+)\\.mypikpak\\.com\\/(.+$)"
+			},
+			"encoding": "utf-8",
+			"forceRunner": "web_request"
+		},
+		{
+			"enable": true,
 			"name": "重定向 PlayStation Store 显示语言",
 			"ruleType": "redirect",
 			"group": "重定向请求",
