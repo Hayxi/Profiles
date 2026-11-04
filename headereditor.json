@@ -145,6 +145,20 @@
 		},
 		{
 			"enable": true,
+			"name": "重定向 App Store 国家地区",
+			"ruleType": "redirect",
+			"group": "重定向请求",
+			"isFunction": false,
+			"to": "https://apps.apple.com/cn/app/$2",
+			"condition": {
+				"regex": "^https?:\\/\\/apps\\.apple\\.com\\/(.+)\\/app\\/(.+$)",
+				"excludeRegex": "^https?:\\/\\/apps\\.apple\\.com\\/cn\\/app\\/(.+$)"
+			},
+			"encoding": "utf-8",
+			"forceRunner": "web_request"
+		},
+		{
+			"enable": true,
 			"name": "重定向 Bangumi 异类域名 1",
 			"ruleType": "redirect",
 			"group": "重定向请求",
